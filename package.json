@@ -1,0 +1,23 @@
+{
+  "name": "bookshelf",
+  "version": "1.0.0",
+  "description": "Bookshelf is an application that lets you manage and track your books and keep your reading habit  alongside Open Library API",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kerem24/bookshelf.git"
+  },
+  "license": "ISC",
+  "author": "kerem24",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "node src/main.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}
